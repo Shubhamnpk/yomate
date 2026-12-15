@@ -241,6 +241,23 @@ export const CurriculumTracker: React.FC = () => {
     });
   };
 
+  const toggleUnitsCompletion = (unitIds: string[], completed: boolean) => {
+    haptic.light();
+    const subUnitIds = unitIds.flatMap((unitId) => unitSubUnitMap.get(unitId) || []);
+    const nextReadUnitIds = completed
+      ? dedupe([...selectedProgress.readUnitIds, ...unitIds])
+      : selectedProgress.readUnitIds.filter((id) => !unitIds.includes(id));
+    const nextSubUnitIds = completed
+      ? dedupe([...selectedProgress.completedSubUnitIds, ...subUnitIds])
+      : selectedProgress.completedSubUnitIds.filter((id) => !subUnitIds.includes(id));
+
+    saveProgressForProgram(selectedProgram.id, {
+      ...selectedProgress,
+      readUnitIds: nextReadUnitIds,
+      completedSubUnitIds: nextSubUnitIds,
+    });
+  };
+
   const toggleSubjectExpanded = (subjectId: string) => {
     haptic.light();
     setExpandedSubjects((prev) =>
@@ -358,6 +375,17 @@ export const CurriculumTracker: React.FC = () => {
         </div>
       </div>
 
+      {allUnitIds.length > 0 && (
+        <button
+          onClick={() => toggleUnitsCompletion(allUnitIds, overallPercent !== 100)}
+          className="w-full rounded-xl px-3 py-2.5 text-xs font-semibold border border-emerald-500/40 bg-emerald-500/10 text-emerald-600 dark:text-emerald-400"
+        >
+          {overallPercent === 100
+            ? `Mark all ${selectedProgram.shortTitle} incomplete`
+            : `Mark all ${selectedProgram.shortTitle} complete`}
+        </button>
+      )}
+
       <div className="rounded-2xl p-3 bg-white dark:bg-zinc-900/70 border border-zinc-200 dark:border-zinc-800">
         <p className="text-xs text-zinc-500 dark:text-zinc-400">
           Last update: {updatedText}
@@ -430,6 +458,14 @@ export const CurriculumTracker: React.FC = () => {
 
               {isExpanded && (
                 <div className="px-3 pb-3 space-y-2 border-t border-zinc-100 dark:border-zinc-800/70">
+                  {subjectUnitIds.length > 0 && (
+                    <button
+                      onClick={() => toggleUnitsCompletion(subjectUnitIds, subjectPercent !== 100)}
+                      className="mt-2 w-full rounded-lg px-2 py-1.5 text-xs font-semibold border border-emerald-500/40 bg-emerald-500/10 text-emerald-600 dark:text-emerald-400"
+                    >
+                      {subjectPercent === 100 ? 'Mark all incomplete' : 'Mark all complete'}
+                    </button>
+                  )}
                   {subject.units.map((unit) => {
                     const doneSubCount = unit.subUnits.filter((subUnit) => completedSubUnitSet.has(subUnit.id)).length;
                     const allSubDone = unit.subUnits.length > 0 && doneSubCount === unit.subUnits.length;
@@ -473,8 +509,17 @@ export const CurriculumTracker: React.FC = () => {
                                     className="mt-0.5 accent-primary-500"
                                   />
                                   <span>
-                                    {subUnit.label ? `${subUnit.label}. ` : ''}
-                                    {subUnit.text}
+                                    <span>
+                                      {subUnit.label ? `${subUnit.label}. ` : ''}
+                                      {subUnit.text}
+                                    </span>
+                                    {subUnit.details && subUnit.details.length > 0 && (
+                                      <span className="mt-1 block space-y-0.5 text-[11px] leading-4 text-zinc-500 dark:text-zinc-400">
+                                        {subUnit.details.map((detail, detailIndex) => (
+                                          <span key={detailIndex} className="block">- {detail}</span>
+                                        ))}
+                                      </span>
+                                    )}
                                   </span>
                                 </label>
                               );

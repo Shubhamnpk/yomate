@@ -1765,22 +1765,22 @@ export const secondYearData: YearData = {
             },
             {
               "id": "biochemistry-microbiology-u2-sub-4",
-              "label": "2.2",
+              "label": "2.3",
               "text": "Lipids and fatty acids: Beta-oxidation of fatty acid"
             },
             {
               "id": "biochemistry-microbiology-u2-sub-5",
-              "label": "2.3",
+              "label": "2.4",
               "text": "Interpret the relation of Carbohydrate, Fat and Protein metabolism."
             },
             {
               "id": "biochemistry-microbiology-u2-sub-6",
-              "label": "2.4",
+              "label": "2.5",
               "text": "Vitamins"
             },
             {
               "id": "biochemistry-microbiology-u2-sub-7",
-              "label": "2.5",
+              "label": "2.6",
               "text": "Enzymes: Coenzymes, Isoenzymes"
             }
           ],
@@ -1795,27 +1795,27 @@ export const secondYearData: YearData = {
           "subUnits": [
             {
               "id": "biochemistry-microbiology-u3-sub-1",
-              "label": "4.1",
+              "label": "3.1",
               "text": "Define, nucleotide, nucleoside, nucleic acid, gene, genome, chromosomes."
             },
             {
               "id": "biochemistry-microbiology-u3-sub-2",
-              "label": "4.2",
+              "label": "3.2",
               "text": "Differentiate between DNA and RNA."
             },
             {
               "id": "biochemistry-microbiology-u3-sub-3",
-              "label": "4.3",
+              "label": "3.3",
               "text": "Discuss DNA replication, transcription and translation."
             },
             {
               "id": "biochemistry-microbiology-u3-sub-4",
-              "label": "4.3",
+              "label": "3.4",
               "text": "List pharmaceutical recombinant products and their uses."
             },
             {
               "id": "biochemistry-microbiology-u3-sub-5",
-              "label": "4.4",
+              "label": "3.5",
               "text": "Discuss the application of gene sequencing and polymerase chain reactions."
             }
           ],
@@ -1938,7 +1938,7 @@ export const secondYearData: YearData = {
             {
               "id": "biochemistry-microbiology-u9-sub-1",
               "label": "",
-              "text": "",
+              "text": "Sterilization and disinfection",
               "details": [
                 "Define sterilization and disinfection.",
                 "Identify crib different method of sterilization and disinfections with suitable examples.",
@@ -1958,10 +1958,7 @@ export const secondYearData: YearData = {
             {
               "id": "biochemistry-microbiology-u10-sub-1",
               "label": "",
-              "text": "",
-              "details": [
-                "Discuss microbial assay of antibiotics (disc diffusion and tube dilution method) and vitamins (cyanocobalamine)"
-              ]
+              "text": "Discuss microbial assay of antibiotics (disc diffusion and tube dilution method) and vitamins (cyanocobalamine)"
             }
           ],
           "completed": false
@@ -2877,10 +2874,7 @@ export const thirdYearData: YearData = {
             {
               "id": "pharmaceutics-2-u4-sub-1",
               "label": "",
-              "text": "",
-              "details": [
-                "Definitions, classification, mechanisms and factors influencing dermal penetration of drugs. Preparation of ointments, pastes, creams and gels. Excipients used in semi solid dosage forms. Evaluation of semi solid dosages forms."
-              ]
+              "text": "Definitions, classification, mechanisms and factors influencing dermal penetration of drugs. Preparation of ointments, pastes, creams and gels. Excipients used in semi solid dosage forms. Evaluation of semi solid dosages forms."
             }
           ],
           "completed": false
@@ -2910,10 +2904,7 @@ export const thirdYearData: YearData = {
             {
               "id": "pharmaceutics-2-u6-sub-1",
               "label": "",
-              "text": "",
-              "details": [
-                "Definition, propellants, containers, valves, types of aerosol systems; formulation and manufacture of aerosols; Evaluation of aerosols; Quality control and stability studies."
-              ]
+              "text": "Definition, propellants, containers, valves, types of aerosol systems; formulation and manufacture of aerosols; Evaluation of aerosols; Quality control and stability studies."
             }
           ],
           "completed": false
@@ -3551,7 +3542,13 @@ export const thirdYearData: YearData = {
           "title": "Lists different types of Eye, ear and nasal preparation",
           "hours": 3,
           "marks": 2,
-          "subUnits": [],
+          "subUnits": [
+            {
+              "id": "pharmacology-2-u8-sub-1",
+              "label": "a",
+              "text": "Lists different types of Eye, ear and nasal preparation"
+            }
+          ],
           "completed": false
         },
         {
@@ -3560,7 +3557,13 @@ export const thirdYearData: YearData = {
           "title": "Toxicology: with emphasis on Organophosphorus, Paracetamol, Barbiturates, Opioids, Heavy metal poisoning",
           "hours": 5,
           "marks": 3,
-          "subUnits": [],
+          "subUnits": [
+            {
+              "id": "pharmacology-2-u9-sub-1",
+              "label": "a",
+              "text": "Toxicology: with emphasis on Organophosphorus, Paracetamol, Barbiturates, Opioids, Heavy metal poisoning"
+            }
+          ],
           "completed": false
         },
         {
@@ -3614,7 +3617,13 @@ export const thirdYearData: YearData = {
           "title": "Urinary acidifiers and alkalizers",
           "hours": 2,
           "marks": 1,
-          "subUnits": [],
+          "subUnits": [
+            {
+              "id": "pharmacology-2-u11-sub-1",
+              "label": "a",
+              "text": "Urinary acidifiers and alkalizers"
+            }
+          ],
           "completed": false
         }
       ],
@@ -3720,12 +3729,12 @@ export const thirdYearData: YearData = {
           "subUnits": [
             {
               "id": "pharm-chem-2-u3-sub-1",
-              "label": "",
+              "label": "note",
               "text": "Chemistry refers to the explanation of the structure (their ring system present, functional groups and the side chains present in the structure)."
             },
             {
               "id": "pharm-chem-2-u3-sub-2",
-              "label": "",
+              "label": "note",
               "text": "Physical properties required only of the parent molecule unless name of the salt is mentioned in the syllabus."
             },
             {
@@ -3999,7 +4008,7 @@ export const thirdYearData: YearData = {
             },
             {
               "id": "pharm-chem-2-u3-sub-55",
-              "label": "",
+              "label": "a",
               "text": "Cisplatin*, Mercaptopurine, Fluorouracil, Vincristine, Taxol, Doxorubicin*, Mitomycin, Methotrexate*, Cyclophosphamide"
             },
             {
@@ -4024,7 +4033,7 @@ export const thirdYearData: YearData = {
             },
             {
               "id": "pharm-chem-2-u3-sub-60",
-              "label": "",
+              "label": "a",
               "text": "Iopanoicacid, Propyliodone, Meglumine"
             },
             {
