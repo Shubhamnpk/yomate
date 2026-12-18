@@ -1412,8 +1412,28 @@ export const secondYearData: YearData = {
           "subUnits": [
             {
               "id": "pharmacognosy-u8-sub-1",
-              "label": "",
-              "text": "1. Define Chromatography. 2. Discuss mobile phase and stationary phase. 3. Discuss principle of chromatography. 4. List different types of chromatographic techniques. 5. Discuss the principle, procedure and application of Thin Layer Chromatography (TLC)."
+              "label": "1",
+              "text": "Define Chromatography."
+            },
+            {
+              "id": "pharmacognosy-u8-sub-2",
+              "label": "2",
+              "text": "Discuss mobile phase and stationary phase."
+            },
+            {
+              "id": "pharmacognosy-u8-sub-3",
+              "label": "3",
+              "text": "Discuss principle of chromatography."
+            },
+            {
+              "id": "pharmacognosy-u8-sub-4",
+              "label": "4",
+              "text": "List different types of chromatographic techniques."
+            },
+            {
+              "id": "pharmacognosy-u8-sub-5",
+              "label": "5",
+              "text": "Discuss the principle, procedure and application of Thin Layer Chromatography (TLC)."
             }
           ],
           "completed": false
@@ -1603,7 +1623,7 @@ export const secondYearData: YearData = {
             {
               "id": "pharmacognosy-u14-sub-1",
               "label": "",
-              "text": "At the end of the course, students will be able to Write Biological source and commercial utilization/value added utilization of"
+              "text": "Write Biological source and commercial utilization/value added utilization of:"
             },
             {
               "id": "pharmacognosy-u14-sub-2",
@@ -4110,18 +4130,70 @@ export const thirdYearData: YearData = {
           "subUnits": [
             {
               "id": "hospital-clinical-u1-sub-1",
-              "label": "",
-              "text": "After the completion of the course, students will be able to"
+              "label": "a",
+              "text": "Define Hospital and its classification based on various criteria, health care delivery system in Nepal."
             },
             {
               "id": "hospital-clinical-u1-sub-2",
-              "label": "a",
-              "text": "Define Hospital and its classification based on various criteria, health care delivery system in Nepal. b Define hospital pharmacy and explain the following:",
+              "label": "b",
+              "text": "Define hospital pharmacy and explain the following:",
               "details": [
                 "Organizational structure of hospital pharmacy.",
-                "Roles and Responsibilities of a hospital pharmacist. c Discuss Drug and Therapeutic committee, its constitution and functions. d Discuss Hospital formulary and Standard Treatment Guidelines: contents, preparation and its revision. e Discuss Drug distribution systems in hospitals: types of drug distribution systems, dispensing to outpatients, ambulatory patients and inpatients. f Explain Central sterile supply unit and Flow chart of CSSD",
-                "Types of material for sterilization. g Define DIC. Discuss Drug and poison information services and sources. h Describe nuclear pharmacy: Clinical applications of radiopharmaceuticals, radiation hazards and their prevention. i Define suture and ligature with classification. j Discuss surgical and medical devices. k Explain total parenteral nutrition (TPN) (definition, composition, classification and application) l Discus computer application in Hospital Pharmacy"
+                "Roles and Responsibilities of a hospital pharmacist."
               ]
+            },
+            {
+              "id": "hospital-clinical-u1-sub-3",
+              "label": "c",
+              "text": "Discuss Drug and Therapeutic committee, its constitution and functions."
+            },
+            {
+              "id": "hospital-clinical-u1-sub-4",
+              "label": "d",
+              "text": "Discuss Hospital formulary and Standard Treatment Guidelines: contents, preparation and its revision."
+            },
+            {
+              "id": "hospital-clinical-u1-sub-5",
+              "label": "e",
+              "text": "Discuss Drug distribution systems in hospitals: types of drug distribution systems, dispensing to outpatients, ambulatory patients and inpatients."
+            },
+            {
+              "id": "hospital-clinical-u1-sub-6",
+              "label": "f",
+              "text": "Explain Central sterile supply unit and Flow chart of CSSD:",
+              "details": [
+                "Types of material for sterilization."
+              ]
+            },
+            {
+              "id": "hospital-clinical-u1-sub-7",
+              "label": "g",
+              "text": "Define DIC. Discuss Drug and poison information services and sources."
+            },
+            {
+              "id": "hospital-clinical-u1-sub-8",
+              "label": "h",
+              "text": "Describe nuclear pharmacy: Clinical applications of radiopharmaceuticals, radiation hazards and their prevention."
+            },
+            {
+              "id": "hospital-clinical-u1-sub-9",
+              "label": "i",
+              "text": "Define suture and ligature with classification."
+            },
+            {
+              "id": "hospital-clinical-u1-sub-10",
+              "label": "j",
+              "text": "Discuss surgical and medical devices."
+            },
+            {
+              "id": "hospital-clinical-u1-sub-11",
+              "label": "k",
+              "text": "Explain total parenteral nutrition (TPN) (definition, composition, classification and application)"
+            },
+            {
+              "id": "hospital-clinical-u1-sub-12",
+              "label": "l",
+              "text": "Discus computer application in Hospital Pharmacy"
             }
           ],
           "completed": false
@@ -4135,8 +4207,63 @@ export const thirdYearData: YearData = {
           "subUnits": [
             {
               "id": "hospital-clinical-u2-sub-1",
-              "label": "",
-              "text": "After the completion of the course, students will be able to a Define and give a brief account of the history and development of clinical pharmacy. b List and explain the role responsibilities and the activities of clinical pharmacist:"
+              "label": "a",
+              "text": "Define and give a brief account of the history and development of clinical pharmacy."
+            },
+            {
+              "id": "hospital-clinical-u2-sub-2",
+              "label": "b",
+              "text": "List and explain the role responsibilities and the activities of clinical pharmacist:"
+            },
+            {
+              "id": "hospital-clinical-u2-sub-3",
+              "label": "c",
+              "text": "Take Medication Histories."
+            },
+            {
+              "id": "hospital-clinical-u2-sub-4",
+              "label": "d",
+              "text": "Interpret and discuss the clinical significance of some clinical laboratory tests: CBC, LFT, RFT, TFT, PFT, Lipid profile"
+            },
+            {
+              "id": "hospital-clinical-u2-sub-5",
+              "label": "e",
+              "text": "Explain the general prescribing guidelines for special populations (pediatric patients, geriatric patients, pregnant and breast-feeding women)."
+            },
+            {
+              "id": "hospital-clinical-u2-sub-6",
+              "label": "f",
+              "text": "Explain the adverse drug reactions, classification and risk factors, Pharmacovigilance, its importance and reporting system."
+            },
+            {
+              "id": "hospital-clinical-u2-sub-7",
+              "label": "g",
+              "text": "Discuss drug interactions: Define drug-drug and drug-food interactions with examples."
+            },
+            {
+              "id": "hospital-clinical-u2-sub-8",
+              "label": "h",
+              "text": "Describe different phases of clinical trials."
+            },
+            {
+              "id": "hospital-clinical-u2-sub-9",
+              "label": "i",
+              "text": "Discuss Therapeutic drug monitoring (TDM), necessity, and criteria for TDM with examples."
+            },
+            {
+              "id": "hospital-clinical-u2-sub-10",
+              "label": "j",
+              "text": "Discuss concept of Rationale Use of Medicine (RUM)."
+            },
+            {
+              "id": "hospital-clinical-u2-sub-11",
+              "label": "k",
+              "text": "Discuss irrational medicine indication and its associated problems."
+            },
+            {
+              "id": "hospital-clinical-u2-sub-12",
+              "label": "l",
+              "text": "Discuss the Prescription and Prescription handling, Medication error"
             }
           ],
           "completed": false
@@ -4251,8 +4378,58 @@ export const thirdYearData: YearData = {
           "subUnits": [
             {
               "id": "pharma-jurisprudence-u2-sub-1",
-              "label": "",
-              "text": "a Introduction of first aid and emergency care. General principle and importance of first aid management. b Explain procedures of taking temperature Condition for taking oral, axillary, groin and rectal temperature. c Discuss method of taking pulse. Sites to take pulse. Condition causing variation, d Discuss method of counting respiration. Conditions causing variation. e Discuss method of taking B.P. Normal blood pressure in different age groups. Conditions causing variation. f Explain types, procedure, indications, required materials and importance of dressing bandage and splint. Process of removing. Methods of disposing. g Introduction, methods, route and importance of injection. Sites of giving injections. Possible complication of injection. h Discuss required materials and methods of giving IV cannulation. Sites of giving IV cannulation. Precaution i Introduction, indication and importance of suturing. Types of suturing. Process of suturing. Removal of suturing. j Discus definition, Type, Indication, procedure and material of catheterization. Care of the catheter. Contraindication. k Explain and demonstrate first aid management of the following emergency condition",
+              "label": "a",
+              "text": "Introduction of first aid and emergency care. General principle and importance of first aid management."
+            },
+            {
+              "id": "pharma-jurisprudence-u2-sub-2",
+              "label": "b",
+              "text": "Explain procedures of taking temperature Condition for taking oral, axillary, groin and rectal temperature."
+            },
+            {
+              "id": "pharma-jurisprudence-u2-sub-3",
+              "label": "c",
+              "text": "Discuss method of taking pulse. Sites to take pulse. Condition causing variation,"
+            },
+            {
+              "id": "pharma-jurisprudence-u2-sub-4",
+              "label": "d",
+              "text": "Discuss method of counting respiration. Conditions causing variation."
+            },
+            {
+              "id": "pharma-jurisprudence-u2-sub-5",
+              "label": "e",
+              "text": "Discuss method of taking B.P. Normal blood pressure in different age groups. Conditions causing variation."
+            },
+            {
+              "id": "pharma-jurisprudence-u2-sub-6",
+              "label": "f",
+              "text": "Explain types, procedure, indications, required materials and importance of dressing bandage and splint. Process of removing. Methods of disposing."
+            },
+            {
+              "id": "pharma-jurisprudence-u2-sub-7",
+              "label": "g",
+              "text": "Introduction, methods, route and importance of injection. Sites of giving injections. Possible complication of injection."
+            },
+            {
+              "id": "pharma-jurisprudence-u2-sub-8",
+              "label": "h",
+              "text": "Discuss required materials and methods of giving IV cannulation. Sites of giving IV cannulation. Precaution"
+            },
+            {
+              "id": "pharma-jurisprudence-u2-sub-9",
+              "label": "i",
+              "text": "Introduction, indication and importance of suturing. Types of suturing. Process of suturing. Removal of suturing."
+            },
+            {
+              "id": "pharma-jurisprudence-u2-sub-10",
+              "label": "j",
+              "text": "Discus definition, Type, Indication, procedure and material of catheterization. Care of the catheter. Contraindication."
+            },
+            {
+              "id": "pharma-jurisprudence-u2-sub-11",
+              "label": "k",
+              "text": "Explain and demonstrate first aid management of the following emergency condition",
               "details": [
                 "CPR",
                 "Shock",
@@ -4284,11 +4461,6 @@ export const thirdYearData: YearData = {
           "marks": 40,
           "subUnits": [
             {
-              "id": "pharma-jurisprudence-u3-sub-1",
-              "label": "",
-              "text": "Course Description: This course gives a brief knowledge of legal and ethical aspects of pharmacy practice including national and international rules and regulations and their enforcing bodies. This also includes pharmaceutical ethics and the codes of conduct for pharmacists and skills for regulatory affairs. Course Objectives: After completion of this unit, students will be able to:"
-            },
-            {
               "id": "pharma-jurisprudence-u3-sub-2",
               "label": "a",
               "text": "Describe the legal system related to different areas of pharmacy practice (Manufacturing, sale distribution, use and control)"
@@ -4296,11 +4468,64 @@ export const thirdYearData: YearData = {
             {
               "id": "pharma-jurisprudence-u3-sub-3",
               "label": "b",
-              "text": "Gain the skills for applying the drug-related legislation, regulation pertaining to pharmaceutical products & practices. 1: Introduction to Jurisprudence: [3 Hrs.] After the completion of this unit, students will be able to: a Define & discuss objectives and principle of Jurisprudence b Discuss history of pharmaceutical legislation. c List health Related provisions in Constitution of Nepal. 2: Acts, Regulation and Codes [16 Hrs.[ After completion of this unit, students will be able to: a Give a brief account of recent Drug Act in Nepal and the rules Regulations, Codes and institutions",
+              "text": "Gain the skills for applying the drug-related legislation, regulation pertaining to pharmaceutical products & practices."
+            },
+            {
+              "id": "pharma-jurisprudence-u3-sub-4",
+              "label": "1.a",
+              "text": "Define & discuss objectives and principle of Jurisprudence"
+            },
+            {
+              "id": "pharma-jurisprudence-u3-sub-5",
+              "label": "1.b",
+              "text": "Discuss history of pharmaceutical legislation."
+            },
+            {
+              "id": "pharma-jurisprudence-u3-sub-6",
+              "label": "1.c",
+              "text": "List health Related provisions in Constitution of Nepal."
+            },
+            {
+              "id": "pharma-jurisprudence-u3-sub-7",
+              "label": "2.a",
+              "text": "Give a brief account of recent Drug Act in Nepal and the rules Regulations, Codes and institutions",
               "details": [
                 "Drug Act",
-                "Drug Consultative and Advisory rule"
+                "Drug Consultative and Advisory rule",
+                "Drug Registration rule",
+                "Drug Inspection and Investigation rule",
+                "Drug Standard Rule",
+                "Drug manufacturing code",
+                "Drug sale and distribution code",
+                "Nepal Pharmacy Council Act and Regulations"
               ]
+            },
+            {
+              "id": "pharma-jurisprudence-u3-sub-8",
+              "label": "3.a",
+              "text": "Give a brief account of the drug related section from following Acts in relation to pharmacy practice.",
+              "details": [
+                "Narcotic control Act",
+                "Hospital Pharmacy guideline",
+                "Consumer protection Act",
+                "Muliki Aparad Samhita Ain 2074 (Section 230 to 237 and 239)",
+                "Drugs banned in Nepal and the reason of drug banning"
+              ]
+            },
+            {
+              "id": "pharma-jurisprudence-u3-sub-9",
+              "label": "4.a",
+              "text": "Discuss Codes of ethics/conduct for pharmacists"
+            },
+            {
+              "id": "pharma-jurisprudence-u3-sub-10",
+              "label": "4.b",
+              "text": "Discuss Professional code of conduct of Nepal Pharmacy Council"
+            },
+            {
+              "id": "pharma-jurisprudence-u3-sub-11",
+              "label": "4.c",
+              "text": "Discuss WHO Ethical criteria on drug promotion."
             }
           ],
           "completed": false
